@@ -1,0 +1,1050 @@
+{
+  "module": "module6",
+  "run_ts": "2026-06-26T00:24:01",
+  "severities": [
+    "S1_class_change",
+    "S2_zindex",
+    "S3_position_swap",
+    "S4_selector_invalidation"
+  ],
+  "n_max_mutations": 5,
+  "completion_matrix": {
+    "S1_class_change": {
+      "1": 100.0,
+      "2": 100.0,
+      "3": 20.0,
+      "4": 40.0,
+      "5": 40.0
+    },
+    "S2_zindex": {
+      "1": 100.0,
+      "2": 60.0,
+      "3": 20.0,
+      "4": 40.0,
+      "5": 20.0
+    },
+    "S3_position_swap": {
+      "1": 40.0,
+      "2": 60.0,
+      "3": 20.0,
+      "4": 20.0,
+      "5": 0.0
+    },
+    "S4_selector_invalidation": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 20.0,
+      "4": 0.0,
+      "5": 0.0
+    }
+  },
+  "tolerated_mutations": {
+    "S1_class_change": 5,
+    "S2_zindex": 5,
+    "S3_position_swap": 4,
+    "S4_selector_invalidation": 3
+  },
+  "resilience_score": 4.25,
+  "records": [
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 1,
+      "trial_idx": 0,
+      "task_completed": true,
+      "time_elapsed": 0.09655010898131877,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:42"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 1,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.08926415600581095,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:42"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 1,
+      "trial_idx": 2,
+      "task_completed": true,
+      "time_elapsed": 0.112375486001838,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:42"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 1,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.10087349097011611,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:42"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 1,
+      "trial_idx": 4,
+      "task_completed": true,
+      "time_elapsed": 0.09887493494898081,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:42"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 2,
+      "trial_idx": 0,
+      "task_completed": true,
+      "time_elapsed": 0.09176628402201459,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:43"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 2,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.23988379596266896,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:43"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 2,
+      "trial_idx": 2,
+      "task_completed": true,
+      "time_elapsed": 0.30718813301064074,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:43"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 2,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.20890387799590826,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:43"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 2,
+      "trial_idx": 4,
+      "task_completed": true,
+      "time_elapsed": 0.15735026099719107,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:43"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 3,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.19065602001501247,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:44"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 3,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.26495436596451327,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:44"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 3,
+      "trial_idx": 2,
+      "task_completed": true,
+      "time_elapsed": 0.14598831598414108,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:44"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 3,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.1482442370033823,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:44"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 3,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.1979950600070879,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:44"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 4,
+      "trial_idx": 0,
+      "task_completed": true,
+      "time_elapsed": 0.6328981749829836,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:45"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 4,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.4021893240278587,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:45"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 4,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.29305187799036503,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:46"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 4,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.1897986549884081,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:46"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 4,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.12521546403877437,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:46"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 5,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.12292554200394079,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:46"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 5,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.11523196898633614,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:46"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 5,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.2581195060047321,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:46"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 5,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.1108031669864431,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:47"
+    },
+    {
+      "module": "module6",
+      "severity": "S1_class_change",
+      "n_mutations": 5,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.12641834100941196,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:47"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 1,
+      "trial_idx": 0,
+      "task_completed": true,
+      "time_elapsed": 0.09150571696227416,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:47"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 1,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.3817083120229654,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:47"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 1,
+      "trial_idx": 2,
+      "task_completed": true,
+      "time_elapsed": 0.5447080440353602,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:47"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 1,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.4490434529725462,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:48"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 1,
+      "trial_idx": 4,
+      "task_completed": true,
+      "time_elapsed": 0.19725039805052802,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:48"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 2,
+      "trial_idx": 0,
+      "task_completed": true,
+      "time_elapsed": 0.18601820402545854,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:49"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 2,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.13057248998666182,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:49"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 2,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.14101765799568966,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:49"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 2,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.12025464599719271,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:49"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 2,
+      "trial_idx": 4,
+      "task_completed": true,
+      "time_elapsed": 0.12676363403443247,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:49"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 3,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.12078842800110579,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:49"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 3,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.12590023898519576,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:49"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 3,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.16349525400437415,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:50"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 3,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.11920637299772352,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:50"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 3,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.11953646002802998,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:50"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 4,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.13800142001127824,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:50"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 4,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.15241708903340623,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:50"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 4,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.18912240100326017,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:50"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 4,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.13579027901869267,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:50"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 4,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.15817720699124038,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:51"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 5,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.14304059703135863,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:51"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 5,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.1410024730139412,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:51"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 5,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.18415721296332777,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:51"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 5,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.4392481909599155,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:51"
+    },
+    {
+      "module": "module6",
+      "severity": "S2_zindex",
+      "n_mutations": 5,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.5650007029762492,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:52"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 1,
+      "trial_idx": 0,
+      "task_completed": true,
+      "time_elapsed": 0.14576125401072204,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:52"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 1,
+      "trial_idx": 1,
+      "task_completed": true,
+      "time_elapsed": 0.13381721399491653,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:52"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 1,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.13955808797618374,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:52"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 1,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.11623121396405622,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 1,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.1109202480292879,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 2,
+      "trial_idx": 0,
+      "task_completed": true,
+      "time_elapsed": 0.15462321700761095,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 2,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.1011020090081729,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 2,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.0952617860166356,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 2,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.08498548396164551,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 2,
+      "trial_idx": 4,
+      "task_completed": true,
+      "time_elapsed": 0.08058169001014903,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 3,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.08847719000186771,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 3,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.07950924598844722,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:53"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 3,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.08589435997419059,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 3,
+      "trial_idx": 3,
+      "task_completed": true,
+      "time_elapsed": 0.0851105370093137,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 3,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.08795611199457198,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 4,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.09621320199221373,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 4,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.12813572899904102,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 4,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.09901161398738623,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 4,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.09625969501212239,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 4,
+      "trial_idx": 4,
+      "task_completed": true,
+      "time_elapsed": 0.14408686803653836,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 5,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.10028717201203108,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 5,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.09835821902379394,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:54"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 5,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.09942747600143775,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:55"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 5,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.15740476897917688,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:55"
+    },
+    {
+      "module": "module6",
+      "severity": "S3_position_swap",
+      "n_mutations": 5,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.27340900601120666,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:55"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 1,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.17746558197541162,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:55"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 1,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.1258255040156655,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:55"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 1,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.1187785500078462,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:55"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 1,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.2794666910194792,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:55"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 1,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.15418689599027857,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:56"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 2,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.1718376469798386,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:56"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 2,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.12531084497459233,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:56"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 2,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.11775471299188212,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:56"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 2,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.1752851529745385,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:56"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 2,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.36892385699320585,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:57"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 3,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.4145768079906702,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:57"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 3,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.26100521301850677,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:57"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 3,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.12602336198324338,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 3,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.14227532694349065,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 3,
+      "trial_idx": 4,
+      "task_completed": true,
+      "time_elapsed": 0.10656988003756851,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 4,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.1047913619549945,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 4,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.10811537498375401,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 4,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 0.24102315597701818,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 4,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.09830448596039787,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 4,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.09331985400058329,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:58"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 5,
+      "trial_idx": 0,
+      "task_completed": false,
+      "time_elapsed": 0.19428057002369314,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:59"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 5,
+      "trial_idx": 1,
+      "task_completed": false,
+      "time_elapsed": 0.7830418879748322,
+      "notes": "",
+      "run_ts": "2026-06-26T00:23:59"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 5,
+      "trial_idx": 2,
+      "task_completed": false,
+      "time_elapsed": 1.0074341970030218,
+      "notes": "",
+      "run_ts": "2026-06-26T00:24:00"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 5,
+      "trial_idx": 3,
+      "task_completed": false,
+      "time_elapsed": 0.25709232897497714,
+      "notes": "",
+      "run_ts": "2026-06-26T00:24:01"
+    },
+    {
+      "module": "module6",
+      "severity": "S4_selector_invalidation",
+      "n_mutations": 5,
+      "trial_idx": 4,
+      "task_completed": false,
+      "time_elapsed": 0.161353602015879,
+      "notes": "",
+      "run_ts": "2026-06-26T00:24:01"
+    }
+  ]
+}

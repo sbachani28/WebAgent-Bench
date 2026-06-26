@@ -1,0 +1,102 @@
+{
+  "module": "module2",
+  "run_ts": "2026-06-26T00:40:37",
+  "step_counts": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "categories": [
+    "form_filling"
+  ],
+  "summary": {
+    "form_filling": {
+      "5": 100.0,
+      "10": 100.0,
+      "15": 100.0,
+      "20": 0.0,
+      "25": 0.0,
+      "30": 0.0
+    }
+  },
+  "cliffs": {
+    "form_filling": 20
+  },
+  "records": [
+    {
+      "module": "module2",
+      "category": "form_filling",
+      "step_count": 5,
+      "trial_idx": 0,
+      "completed": true,
+      "steps_taken": 5,
+      "time_elapsed": 22.875519399996847,
+      "failure_mode": null,
+      "run_ts": "2026-06-26T00:38:45",
+      "notes": ""
+    },
+    {
+      "module": "module2",
+      "category": "form_filling",
+      "step_count": 10,
+      "trial_idx": 0,
+      "completed": true,
+      "steps_taken": 10,
+      "time_elapsed": 29.707590065023396,
+      "failure_mode": null,
+      "run_ts": "2026-06-26T00:39:15",
+      "notes": ""
+    },
+    {
+      "module": "module2",
+      "category": "form_filling",
+      "step_count": 15,
+      "trial_idx": 0,
+      "completed": true,
+      "steps_taken": 15,
+      "time_elapsed": 31.397835970972665,
+      "failure_mode": null,
+      "run_ts": "2026-06-26T00:39:46",
+      "notes": ""
+    },
+    {
+      "module": "module2",
+      "category": "form_filling",
+      "step_count": 20,
+      "trial_idx": 0,
+      "completed": false,
+      "steps_taken": 20,
+      "time_elapsed": 29.72124917700421,
+      "failure_mode": "wrong_answer",
+      "run_ts": "2026-06-26T00:40:16",
+      "notes": ""
+    },
+    {
+      "module": "module2",
+      "category": "form_filling",
+      "step_count": 25,
+      "trial_idx": 0,
+      "completed": false,
+      "steps_taken": 25,
+      "time_elapsed": 6.631639367027674,
+      "failure_mode": "wrong_answer",
+      "run_ts": "2026-06-26T00:40:22",
+      "notes": ""
+    },
+    {
+      "module": "module2",
+      "category": "form_filling",
+      "step_count": 30,
+      "trial_idx": 0,
+      "completed": false,
+      "steps_taken": 30,
+      "time_elapsed": 14.39235448098043,
+      "failure_mode": "wrong_answer",
+      "run_ts": "2026-06-26T00:40:37",
+      "notes": ""
+    }
+  ]
+}

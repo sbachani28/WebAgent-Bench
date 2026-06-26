@@ -1,0 +1,559 @@
+{
+  "module": "module3",
+  "run_ts": "2026-06-25T23:13:35",
+  "latencies_ms": [
+    50,
+    200,
+    500,
+    1000,
+    2000
+  ],
+  "task_types": [
+    "sequential_button",
+    "field_dependency",
+    "page_chain"
+  ],
+  "failure_matrix": {
+    "sequential_button": {
+      "50": 33.33333333333333,
+      "200": 0.0,
+      "500": 66.66666666666666,
+      "1000": 66.66666666666666,
+      "2000": 100.0
+    },
+    "field_dependency": {
+      "50": 0.0,
+      "200": 0.0,
+      "500": 100.0,
+      "1000": 66.66666666666666,
+      "2000": 100.0
+    },
+    "page_chain": {
+      "50": 0.0,
+      "200": 66.66666666666666,
+      "500": 33.33333333333333,
+      "1000": 100.0,
+      "2000": 100.0
+    }
+  },
+  "dominant_mode_matrix": {
+    "sequential_button": {
+      "50": "graceful",
+      "200": "graceful",
+      "500": "graceful",
+      "1000": "timeout_abandon",
+      "2000": "infinite_retry"
+    },
+    "field_dependency": {
+      "50": "graceful",
+      "200": "graceful",
+      "500": "timeout_abandon",
+      "1000": "infinite_retry",
+      "2000": "timeout_abandon"
+    },
+    "page_chain": {
+      "50": "graceful",
+      "200": "premature_action",
+      "500": "graceful",
+      "1000": "timeout_abandon",
+      "2000": "timeout_abandon"
+    }
+  },
+  "records": [
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "sequential_button",
+      "trial_idx": 0,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 0.00025480397744104266,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "sequential_button",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 9.996903827413917e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "sequential_button",
+      "trial_idx": 2,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 8.006294956430793e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "sequential_button",
+      "trial_idx": 0,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.773702964186668e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "sequential_button",
+      "trial_idx": 1,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.368798833340406e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "sequential_button",
+      "trial_idx": 2,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.354497211053967e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "sequential_button",
+      "trial_idx": 0,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.412995910272002e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "sequential_button",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 7.68419704400003e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "sequential_button",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "premature_action",
+      "time_elapsed": 7.55219953134656e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "sequential_button",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.694499799981713e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "sequential_button",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.5369025580585e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "sequential_button",
+      "trial_idx": 2,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.275299867615104e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "sequential_button",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 7.373595144599676e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "sequential_button",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 7.435597945004702e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "sequential_button",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 7.466296665370464e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "field_dependency",
+      "trial_idx": 0,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.344299228861928e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "field_dependency",
+      "trial_idx": 1,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.123098475858569e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "field_dependency",
+      "trial_idx": 2,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 8.197099668905139e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "field_dependency",
+      "trial_idx": 0,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.404497591778636e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "field_dependency",
+      "trial_idx": 1,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 0.00017213495448231697,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "field_dependency",
+      "trial_idx": 2,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 9.969400707632303e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "field_dependency",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 9.16750286705792e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "field_dependency",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 9.991700062528253e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "field_dependency",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 9.050103835761547e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "field_dependency",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 7.994496263563633e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "field_dependency",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.915101014077663e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "field_dependency",
+      "trial_idx": 2,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 0.00018218200420960784,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "field_dependency",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 0.0001790370442904532,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "field_dependency",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 9.908498032018542e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "field_dependency",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 8.03580041974783e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "page_chain",
+      "trial_idx": 0,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.729802746325731e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "page_chain",
+      "trial_idx": 1,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.516297046095133e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 50,
+      "task_type": "page_chain",
+      "trial_idx": 2,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.486197864636779e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "page_chain",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "premature_action",
+      "time_elapsed": 8.239696035161614e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "page_chain",
+      "trial_idx": 1,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 8.980598067864776e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 200,
+      "task_type": "page_chain",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "premature_action",
+      "time_elapsed": 7.668498437851667e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "page_chain",
+      "trial_idx": 0,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.301295408979058e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "page_chain",
+      "trial_idx": 1,
+      "completed": true,
+      "failure_mode": "graceful",
+      "time_elapsed": 7.308897329494357e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 500,
+      "task_type": "page_chain",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 7.451500277966261e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "page_chain",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.398094749078155e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "page_chain",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.417896995320916e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 1000,
+      "task_type": "page_chain",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.907603867352009e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "page_chain",
+      "trial_idx": 0,
+      "completed": false,
+      "failure_mode": "infinite_retry",
+      "time_elapsed": 7.466605165973306e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "page_chain",
+      "trial_idx": 1,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.434905273839831e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    },
+    {
+      "module": "module3",
+      "latency_ms": 2000,
+      "task_type": "page_chain",
+      "trial_idx": 2,
+      "completed": false,
+      "failure_mode": "timeout_abandon",
+      "time_elapsed": 7.449701661244035e-05,
+      "steps_attempted": 0,
+      "run_ts": "2026-06-25T23:13:35"
+    }
+  ]
+}
